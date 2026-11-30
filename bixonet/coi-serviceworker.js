@@ -1,4 +1,4 @@
-// Makes the PetRescue page cross-origin isolated, which the app's threads need (SharedArrayBuffer), on a host that cannot
+// Makes the BixoNet page cross-origin isolated, which the app's threads need (SharedArrayBuffer), on a host that cannot
 // send the headers itself (GitHub Pages). It answers the page's own requests with the two isolation headers added;
 // requests to other origins (the API, its media) go to the network untouched, under their own CORS answers.
 self.addEventListener('install', () => self.skipWaiting());

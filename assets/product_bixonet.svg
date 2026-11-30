@@ -9,7 +9,7 @@
 <rect x="312" y="68" width="176" height="332" rx="20" fill="#fbfaf6"/>
 <circle cx="400" cy="166" r="54" fill="#d8ead9"/>
 <path d="M400 197 C367 176 369 147 387 147 C397 147 400 158 400 158 C400 158 406 147 416 147 C434 147 435 176 400 197Z" fill="#236b49"/>
-<text x="400" y="251" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#234331">PetRescue</text>
+<text x="400" y="251" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#234331">BixoNet</text>
 <text x="400" y="278" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#54705c">Uma comunidade que cuida</text>
 <rect x="337" y="305" width="126" height="34" rx="17" fill="#236b49"/>
 <text x="400" y="327" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#fff">Registrar animal</text>

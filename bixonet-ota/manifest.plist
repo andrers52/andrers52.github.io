@@ -9,15 +9,15 @@
       <array>
         <dict>
           <key>kind</key><string>software-package</string>
-          <key>url</key><string>https://silverstudioshq.com/petrescue-ota/PetRescue.ipa</string>
+          <key>url</key><string>https://silverstudioshq.com/bixonet-ota/BixoNet.ipa</string>
         </dict>
       </array>
       <key>metadata</key>
       <dict>
-        <key>bundle-identifier</key><string>com.silverstudios.petrescue</string>
+        <key>bundle-identifier</key><string>com.silverstudios.bixonet</string>
         <key>bundle-version</key><string>0.1.0</string>
         <key>kind</key><string>software</string>
-        <key>title</key><string>PetRescue</string>
+        <key>title</key><string>BixoNet</string>
       </dict>
     </dict>
   </array>
