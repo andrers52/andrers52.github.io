@@ -35,10 +35,10 @@ const I18N = {
 
     "products.title": "Products",
     "products.intro": "Our philosophy, already at work.",
-    "products.cl.alt": "Corrida Leve app",
-    "products.cl.desc":
-      "A gentle running companion (em português) that takes anyone from the couch to their first light runs — adaptive plans, no pressure, no ads. Currently in closed testing on iOS.",
-    "products.cl.dl": "Download for iPhone ↗",
+    "products.rita.alt": "Organic white structures grown among a garden",
+    "products.rita.desc":
+      "An open-source embedded evolutionary runtime with a small rule language for goal-first adaptive behavior: your application defines the inputs, the outputs and the credit, and a population evolves the mapping between them. C/C++ core, with C and Python bindings and a WebAssembly build.",
+    "products.rita.btn": "View on GitHub ↗",
     "products.pr.alt": "BixoNet app",
     "products.pr.desc":
       "A community tool for recording sightings and keeping private drafts about lost and found animals. Community publishing is still in development.",
@@ -139,10 +139,10 @@ const I18N = {
 
     "products.title": "Produtos",
     "products.intro": "Nossa filosofia, já em ação.",
-    "products.cl.alt": "Aplicativo Corrida Leve",
-    "products.cl.desc":
-      "Um companheiro gentil de corrida que leva qualquer pessoa do sofá às suas primeiras corridas leves — planos adaptativos, sem pressão, sem anúncios. Em teste fechado no iOS.",
-    "products.cl.dl": "Baixar para iPhone ↗",
+    "products.rita.alt": "Estruturas brancas orgânicas crescidas em meio a um jardim",
+    "products.rita.desc":
+      "Um runtime evolutivo embarcado e open source, com uma pequena linguagem de regras para comportamento adaptativo orientado a objetivos: sua aplicação define as entradas, as saídas e a recompensa, e uma população evolui o mapeamento entre elas. Núcleo em C/C++, com bindings para C e Python e build para WebAssembly.",
+    "products.rita.btn": "Ver no GitHub ↗",
     "products.pr.alt": "Aplicativo BixoNet",
     "products.pr.desc":
       "Uma ferramenta comunitária para registrar avistamentos e guardar rascunhos privados sobre animais perdidos ou encontrados. A publicação comunitária ainda está em desenvolvimento.",
